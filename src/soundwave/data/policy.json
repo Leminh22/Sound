@@ -1,0 +1,103 @@
+{
+  "sections": [
+    {
+      "id": "dmca",
+      "title": "Chính sách Bản quyền & DMCA",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "SoundWave tôn trọng quyền sở hữu trí tuệ của nghệ sĩ, nhà sáng tác và mọi chủ sở hữu nội dung trên nền tảng."
+        },
+        {
+          "type": "h3",
+          "text": "Quyền sở hữu nội dung"
+        },
+        {
+          "type": "p",
+          "text": "Người dùng giữ toàn bộ quyền sở hữu đối với nội dung tải lên và chỉ cấp cho chúng tôi quyền cần thiết để lưu trữ, phân phối trong phạm vi dịch vụ."
+        },
+        {
+          "type": "h3",
+          "text": "Báo cáo vi phạm"
+        },
+        {
+          "type": "p",
+          "text": "Nếu tác phẩm của bạn bị sử dụng trái phép, hãy gửi thông báo đến copyright@soundwave.vn. Chúng tôi phản hồi trong 3–5 ngày làm việc."
+        },
+        {
+          "type": "p",
+          "text": "Cam kết của chúng tôi: mọi báo cáo đều được xem xét công bằng, minh bạch và bảo mật."
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "title": "Bảo mật thông tin người nghe",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chúng tôi chỉ thu thập dữ liệu cần thiết để cung cấp trải nghiệm nghe nhạc tốt hơn và không bán thông tin cá nhân cho bên thứ ba. Bạn có quyền yêu cầu xem, sửa hoặc xóa dữ liệu của mình bất kỳ lúc nào."
+        }
+      ]
+    },
+    {
+      "id": "terms",
+      "title": "Điều khoản dịch vụ",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Khi sử dụng SoundWave, bạn đồng ý không sao chép, phát tán trái phép nội dung, không can thiệp vào hệ thống và tuân thủ pháp luật hiện hành. Chúng tôi có thể tạm khóa tài khoản vi phạm sau khi thông báo."
+        }
+      ]
+    },
+    {
+      "id": "premium",
+      "title": "Điều khoản gói Premium",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Gói Premium được gia hạn theo tháng và có thể hủy bất kỳ lúc nào trong phần cài đặt tài khoản."
+        },
+        {
+          "type": "h3",
+          "text": "Free"
+        },
+        {
+          "type": "h3",
+          "text": "Premium"
+        },
+        {
+          "type": "h3",
+          "text": "Family"
+        }
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "name": "Free",
+      "price": "0đ",
+      "features": [
+        "Nghe có quảng cáo",
+        "Chất lượng chuẩn"
+      ]
+    },
+    {
+      "name": "Premium",
+      "price": "59.000đ/tháng",
+      "features": [
+        "Không quảng cáo",
+        "Nghe offline",
+        "Chất lượng cao"
+      ]
+    },
+    {
+      "name": "Family",
+      "price": "99.000đ/tháng",
+      "features": [
+        "Tối đa 6 tài khoản",
+        "Mọi quyền lợi Premium"
+      ]
+    }
+  ]
+}

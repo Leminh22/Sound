@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #ff5a16;
+  --color-ink: #f5f3f0;
+  --color-muted: #97928d;
+  --color-surface: #151516;
+  --color-canvas: #0c0c0d;
+  --font-sans: "DM Sans", sans-serif;
+  --font-heading: "Manrope", sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 100px; }
+  body { @apply m-0 min-w-80 bg-canvas font-sans text-ink antialiased; }
+  h1, h2, h3, h4 { @apply font-heading; }
+  button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
+  button, select { @apply cursor-pointer; }
+  button:disabled { @apply cursor-not-allowed opacity-50; }
+  a, button, input, select, textarea { @apply focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand; }
+  ::selection { @apply bg-brand text-white; }
+  audio { color-scheme: dark; }
+}
+
+@layer components {
+  .shell { @apply mx-auto w-[calc(100%_-_32px)] max-w-[1080px] md:w-[calc(100%_-_64px)]; }
+  .eyebrow { @apply text-[10px] font-extrabold uppercase tracking-[.25em] text-brand; }
+  .page-title { @apply mt-3 mb-4 text-3xl leading-[1.18] font-bold tracking-[-.04em] md:text-[40px] 2xl:text-5xl; }
+  .section-title { @apply mt-2 text-xl font-bold leading-tight tracking-[-.035em] md:text-[26px] 2xl:text-3xl; }
+  .page-spacing { @apply py-10 md:py-12 2xl:py-16; }
+  .section-spacing { @apply py-10 md:py-12 2xl:py-16; }
+  .button-primary { @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-full border border-transparent bg-brand px-5 text-[13px] font-bold text-white transition hover:-translate-y-0.5 hover:bg-orange-500; }
+  .button-secondary { @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-full border border-white/25 bg-transparent px-5 text-[13px] font-bold transition hover:border-white hover:bg-white/5; }
+  .input-field { @apply w-full rounded border border-white/15 bg-canvas px-3 py-2.5 text-sm text-ink outline-none transition focus:border-brand; }
+  .text-link { @apply text-sm text-muted transition hover:text-brand; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  html { scroll-behavior: auto; }
+}
+
+
+
+.figma-custom-code-fragment {
+  display: contents;
+}
+
+.figma-bypass-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 2147483647;
+  transform: translateY(-150%);
+  border-radius: 6px;
+  background: #111827;
+  color: #fff;
+  padding: 8px 12px;
+  font: 600 14px/1.2 system-ui, sans-serif;
+  text-decoration: none;
+}
+
+.figma-bypass-link:focus {
+  transform: translateY(0);
+}

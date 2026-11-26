@@ -1,0 +1,65 @@
+{
+  "heading": "Kết nối nghệ sĩ Việt Nam độc lập với hàng triệu tâm hồn yêu âm nhạc.",
+  "description": "Chúng tôi tin rằng mọi giọng hát đều xứng đáng được lắng nghe, và mỗi người nghe đều xứng đáng tìm thấy một bài hát thuộc về mình.",
+  "missions": [
+    {
+      "title": "Trao quyền cho nghệ sĩ",
+      "description": "Công cụ, dữ liệu và cộng đồng để nghệ sĩ làm chủ hành trình sáng tạo."
+    },
+    {
+      "title": "Tôn trọng bản quyền",
+      "description": "Minh bạch trong chia sẻ doanh thu và bảo vệ giá trị của từng tác phẩm."
+    },
+    {
+      "title": "Kết nối chân thật",
+      "description": "Khoảng cách giữa nghệ sĩ và người nghe chưa bao giờ gần đến thế."
+    }
+  ],
+  "team": [
+    {
+      "name": "Nguyễn Hữu Minh Thy",
+      "role": "Founder & Creative Director",
+      "image": "/images/team-1.jpg",
+      "socials": [
+        {
+          "url": "https://www.instagram.com/p/DL1wUxSvOev/",
+          "label": "Instagram"
+        },
+        {
+          "url": "https://www.facebook.com/thy.nguyenhuu.5/",
+          "label": "Facebook"
+        }
+      ]
+    },
+    {
+      "name": "Jonathan Ive (Jony Ive)",
+      "role": "Product Designer",
+      "image": "/images/team-2.jpg",
+      "socials": [
+        {
+          "url": "https://www.instagram.com/popular/jony-ive/",
+          "label": "Instagram"
+        },
+        {
+          "url": "https://www.facebook.com/p/Jonathan-Jony-Ive-Fan-Page-100050232950952/",
+          "label": "Facebook"
+        }
+      ]
+    },
+    {
+      "name": "Taylor Swift",
+      "role": "Artist Relations",
+      "image": "/images/team-3.jpg",
+      "socials": [
+        {
+          "url": "https://www.instagram.com/taylorswift/",
+          "label": "Instagram"
+        },
+        {
+          "url": "https://www.facebook.com/TaylorSwift/",
+          "label": "Facebook"
+        }
+      ]
+    }
+  ]
+}

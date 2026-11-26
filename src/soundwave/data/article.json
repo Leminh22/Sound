@@ -1,0 +1,30 @@
+{
+  "title": "“Tôi viết nhạc để giữ lại những điều không thể nói thành lời.”",
+  "lead": "Mây Lang Thang trò chuyện về album đầu tay, sự cô đơn giữa thành phố và hành trình tìm thấy tiếng nói của chính mình.",
+  "author": "An Lam",
+  "date": "18 tháng 04, 2026",
+  "image": "/images/news-1.jpg",
+  "caption": "Mây Lang Thang trong đêm diễn ra mắt album.",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Trong căn phòng thu nhỏ nằm trên tầng bốn của một ngôi nhà cũ, Mây đang chỉnh lại dây đàn. Ngoài cửa sổ, thành phố vừa lên đèn. “Đây là nơi hầu hết những bài hát trong album được sinh ra,” cô nói."
+    },
+    {
+      "type": "h2",
+      "text": "Một album như cuốn nhật ký mở"
+    },
+    {
+      "type": "p",
+      "text": "Những Ngày Xanh không cố gắng kể một câu chuyện liền mạch. Thay vào đó, tám ca khúc là tám lát cắt: một chiều mưa, một chuyến xe muộn, một lời chưa kịp nói."
+    },
+    {
+      "type": "blockquote",
+      "text": "“Âm nhạc hay nhất là khi người nghe tìm thấy câu chuyện của họ trong câu chuyện của mình.”"
+    },
+    {
+      "type": "p",
+      "text": "Với Mây, làm nhạc độc lập không chỉ là tự do sáng tạo, mà còn là trách nhiệm với từng thanh âm được gửi đến khán giả."
+    }
+  ]
+}

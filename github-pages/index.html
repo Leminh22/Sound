@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101012" />
+    <meta name="description" content="Khám phá âm nhạc và nghệ sĩ cùng SoundWave." />
+    <title>SoundWave — Âm nhạc cho mọi khoảnh khắc</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="site.css" />
+    <script src="site.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar"><a class="brand" href="#home" aria-label="SoundWave trang chủ"><span class="brand-mark">♫</span>Sound<span>Wave</span></a><nav aria-label="Điều hướng"><a href="#home">Trang chủ</a><a href="#search">Khám phá</a><a href="#player">Thư viện</a><a href="#about">Về SoundWave</a></nav><a class="button button-small" href="#search">Nghe nhạc</a></header>
+    <main id="app" tabindex="-1"><p class="loading">Đang tải thư viện nhạc…</p></main>
+    <footer><a class="brand" href="#home"><span class="brand-mark">♫</span>Sound<span>Wave</span></a><p>Âm nhạc cho mọi khoảnh khắc. Kết nối bằng những thanh âm.</p><small>© 2026 SoundWave · Bản nghe nhạc tĩnh</small></footer>
+    <aside class="player" aria-label="Trình phát nhạc"><img id="now-cover" src="images/cover-1.jpg" alt="" /><div class="now"><strong id="now-title">Chọn một bài hát</strong><span id="now-artist">SoundWave</span></div><button id="play-toggle" class="round" type="button" aria-label="Phát hoặc tạm dừng">▶</button><audio id="audio" preload="none"></audio><a class="player-link" href="#player">Mở thư viện</a></aside>
+  </body>
+</html>

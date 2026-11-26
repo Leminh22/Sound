@@ -1,0 +1,55 @@
+{
+  "artist": {
+    "name": "Taylor Swift",
+    "image": "/images/artist-1.jpg",
+    "eyebrow": "Nghệ sĩ nổi bật",
+    "description": "Ca sĩ kiêm nhạc sĩ người Mỹ, nổi tiếng với những ca khúc pop kể chuyện về tình yêu, ký ức và những cảm xúc rất đời thường.",
+    "songIds": [
+      "the-fate-of-ophelia",
+      "love-story",
+      "Cruel-Summer",
+      "Blank-Space",
+      "You-Belong-With-Me",
+      "Patient-Zero",
+      "Style",
+      "Cardigan"
+    ]
+  },
+  "composer": {
+    "name": "Khắc Hưng",
+    "image": "/images/composer-1.jpg",
+    "eyebrow": "Nhạc sĩ · Nhà sản xuất",
+    "description": "Một trong những nhà sản xuất âm nhạc trẻ đầy tài năng và được biết đến như một nghệ sĩ tạo hit.",
+    "awards": [
+      "Grammy của Việt Nam 2023",
+      "Làn Sóng Xanh",
+      "150+ tác phẩm"
+    ],
+    "songIds": [
+      "the-fate-of-ophelia",
+      "nhu-mot-nguoi-rung",
+      "luu-nien",
+      "tim-em",
+      "khong-buong",
+      "theu-hoa-det-gam"
+    ]
+  },
+  "album": {
+    "name": "The Life of a Showgirl",
+    "image": "/images/cover-1.jpg",
+    "artist": "Taylor Swift",
+    "eyebrow": "Album · Pop",
+    "description": "Album đánh dấu những câu chuyện âm nhạc đầy màu sắc, cảm xúc và phong cách Pop đặc trưng của Taylor Swift.",
+    "releaseDate": "03.10.2025",
+    "songIds": [
+      "the-fate-of-ophelia",
+      "nhu-mot-nguoi-rung",
+      "luu-nien",
+      "tim-em",
+      "khong-buong",
+      "theu-hoa-det-gam",
+      "love-story",
+      "bong-hoa-dep-nhat"
+    ]
+  }
+}

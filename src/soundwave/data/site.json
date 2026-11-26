@@ -1,0 +1,50 @@
+{
+  "pages": [
+    { "key": "home", "path": "/", "legacy": "/index.html", "label": "Trang chủ" },
+    { "key": "search", "path": "/search", "legacy": "/search.html", "label": "Khám phá" },
+    { "key": "artist", "path": "/artists", "legacy": "/artist-songs.html", "label": "Nghệ sĩ" },
+    { "key": "composer", "path": "/composers", "legacy": "/composer-songs.html", "label": "Tác giả" },
+    { "key": "album", "path": "/albums", "legacy": "/album-songs.html", "label": "Album" },
+    { "key": "article", "path": "/stories", "legacy": "/detail.html", "label": "Tin nhạc" },
+    { "key": "about", "path": "/about", "legacy": "/about.html", "label": "Về chúng tôi" },
+    { "key": "contact", "path": "/contact", "legacy": "/contact.html", "label": "Liên hệ" },
+    { "key": "player", "path": "/player", "legacy": "/player.html", "label": "Trình phát" },
+    { "key": "song", "path": "/songs", "legacy": "/song-detail.html", "label": "Lời bài hát" },
+    { "key": "policy", "path": "/policies", "legacy": "/policy-terms.html", "label": "Chính sách & Điều khoản" }
+  ],
+  "slides": [
+    {
+      "image": "/images/hero-1.jpg",
+      "alt": "Nghệ sĩ biểu diễn trên sân khấu",
+      "eyebrow": "Âm nhạc không giới hạn",
+      "title": "Nghe điều bạn yêu.",
+      "accent": "Sống theo nhịp riêng.",
+      "description": "Khám phá âm thanh mới, kết nối với nghệ sĩ độc lập và để mỗi khoảnh khắc đều có nhạc nền của riêng bạn.",
+      "credit": "Mây Lang Thang"
+    },
+    {
+      "image": "/images/hero-2.jpg",
+      "alt": "Nghệ sĩ độc lập",
+      "eyebrow": "Mọi giai điệu đều có chỗ đứng",
+      "title": "Mỗi thể loại",
+      "accent": "đều có sân khấu.",
+      "description": "Những bài hát, bản demo và giai điệu mới đang chờ bạn khám phá. Tìm một âm thanh thật khác, thật riêng.",
+      "credit": "Linh Cáo"
+    },
+    {
+      "image": "/images/hero-3.jpg",
+      "alt": "Không gian âm nhạc sáng tạo",
+      "eyebrow": "Dành cho nghệ sĩ",
+      "title": "Tất cả bắt đầu",
+      "accent": "từ một giai điệu.",
+      "description": "Nơi những tiếng nói sáng tạo gặp gỡ người yêu nhạc. Cùng định hình điều gì sẽ đến tiếp theo trong âm nhạc.",
+      "credit": "Kha"
+    }
+  ],
+  "categories": [
+    { "title": "Indie Việt", "description": "Mộc mạc & tự do", "colors": ["#ea5a1b", "#792c17"], "query": "Indie" },
+    { "title": "Pop yêu thích", "description": "Giai điệu thuộc về bạn", "colors": ["#536f7a", "#192d36"], "query": "Pop" },
+    { "title": "V-Pop hôm nay", "description": "Bật mood cùng nhạc Việt", "colors": ["#8d4ce8", "#2f185d"], "query": "V-Pop" },
+    { "title": "Ballad & Chill", "description": "Nhẹ nhàng thảnh thơi", "colors": ["#b49b54", "#3b3a20"], "query": "Ballad" }
+  ]
+}
